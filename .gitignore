@@ -5,3 +5,5 @@ build
 .DS_Store
 .vscode
 coverage
+Frontendapp/frontend/src/assets/Antigravity.exe
+*.exe
